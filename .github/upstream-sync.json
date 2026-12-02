@@ -1,0 +1,9 @@
+{
+  "upstream": "c90f487991fc88759391d48761180158dbb84374",
+  "status": "conflicts",
+  "conflicts": [
+    "plugins/debloat/src/main.rs",
+    "plugins/rust-explorer/src/main.rs",
+    "src/ui.rs"
+  ]
+}
