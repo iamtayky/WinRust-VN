@@ -1,0 +1,21 @@
+{
+  "upstream": "c46def6e53f3c747c3c514b2b401f93291d2b04e",
+  "status": "conflicts",
+  "conflicts": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "README.md",
+    "ReShell/src/hotkeys.rs",
+    "common/src/lib.rs",
+    "plugins/debloat/src/main.rs",
+    "plugins/rust-explorer/src/main.rs",
+    "plugins/rust-explorer/src/ui.rs",
+    "plugins/rust-search/src/bin/rs-launcher.rs",
+    "plugins/rust-settings/src/main.rs",
+    "plugins/topbar/src/fly.rs",
+    "plugins/topbar/src/main.rs",
+    "plugins/topbar/src/settings.rs",
+    "src/main.rs",
+    "src/ui.rs"
+  ]
+}
