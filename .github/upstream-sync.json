@@ -1,0 +1,26 @@
+{
+  "upstream": "92bdf064a72f9332487d6403fb8e2da7196d98f9",
+  "status": "conflicts",
+  "conflicts": [
+    "Cargo.lock",
+    "Cargo.toml",
+    "README.md",
+    "ReShell/src/hotkeys.rs",
+    "common/src/lib.rs",
+    "plugins/debloat/src/main.rs",
+    "plugins/photoview/src/main.rs",
+    "plugins/rtaskmgr-win32/src/draw.rs",
+    "plugins/rtaskmgr-win32/src/model.rs",
+    "plugins/rust-explorer/src/main.rs",
+    "plugins/rust-explorer/src/ui.rs",
+    "plugins/rust-search/src/bin/rs-launcher.rs",
+    "plugins/rust-settings/src/main.rs",
+    "plugins/topbar/src/fly.rs",
+    "plugins/topbar/src/lang.rs",
+    "plugins/topbar/src/main.rs",
+    "plugins/topbar/src/settings.rs",
+    "plugins/wiztree/src/main.rs",
+    "src/main.rs",
+    "src/ui.rs"
+  ]
+}
